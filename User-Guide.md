@@ -67,3 +67,5 @@ The stdinCommandFacility reads the available commands from a file, then one can
 execute these command by typing their IDs on stdin:
 
     daq_application -c stdin://sourcecode/appfwk/schema/fdpc-job.json
+
+![Demo](https://cernbox.cern.ch/index.php/s/BxvvU0PlPuyHjla/download)
